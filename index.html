@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alejandro Amador - System Administrator with 20+ years of experience in Linux, DevOps, Automation, IaC, and AI-assisted operations.">
+    <title>Alejandro Amador &mdash; System Administrator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===================== NAV ===================== -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="prompt">~/</span><span class="nav-name">alejandro.amador</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-scanline"></div>
+        <div class="hero-container">
+            <div class="hero-text">
+                <div class="hero-prompt-line">
+                    <span class="prompt-prefix">root@server:~$</span>
+                    <span class="blinking-cursor"></span>
+                </div>
+                <h1 class="hero-name">Alejandro<br><span class="accent">Amador</span></h1>
+                <h2 class="hero-title">System Administrator</h2>
+                <p class="hero-tagline" id="typingTarget"></p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="#services" class="btn btn-ghost">View Services</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-value">20+</span>
+                        <span class="stat-label">Years of Experience</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-value">100%</span>
+                        <span class="stat-label">Uptime Focused</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-value">6</span>
+                        <span class="stat-label">Core Disciplines</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-photo-wrapper">
+                <div class="hero-photo-frame">
+                    <div class="photo-placeholder">
+                        <div class="photo-inner">
+                            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="40" cy="28" r="14" stroke="#00FF41" stroke-width="1.5"/>
+                                <path d="M12 68c0-15.464 12.536-28 28-28s28 12.536 28 28" stroke="#00FF41" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                            <p class="photo-label">Photo<br>Coming Soon</p>
+                        </div>
+                    </div>
+                    <div class="frame-corner tl"></div>
+                    <div class="frame-corner tr"></div>
+                    <div class="frame-corner bl"></div>
+                    <div class="frame-corner br"></div>
+                </div>
+                <div class="hero-terminal-badge">
+                    <span class="badge-dot"></span>
+                    <span>Systems Online</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section id="services" class="section fade-in-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// services</span>
+                <h2 class="section-title">What I Do</h2>
+                <p class="section-subtitle">End-to-end infrastructure expertise for businesses that cannot afford downtime.</p>
+            </div>
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="8" width="40" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                            <rect x="4" y="22" width="40" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="38" cy="13" r="2" fill="currentColor"/>
+                            <circle cx="38" cy="27" r="2" fill="currentColor"/>
+                            <path d="M10 13h14M10 27h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M14 36v6M24 36v6M34 36v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Linux Administration</h3>
+                    <p>Server provisioning, hardening, performance tuning, and long-term maintenance on RHEL, Ubuntu, Debian, and more.</p>
+                    <span class="service-tag">RHEL &bull; Ubuntu &bull; Bash</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="6" y="6" width="36" height="28" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 42h16M24 34v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M13 18l4 4-4 4M21 22h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Windows Server</h3>
+                    <p>Active Directory, Group Policy, DNS/DHCP, and enterprise Windows environments built for reliability and scale.</p>
+                    <span class="service-tag">AD &bull; GPO &bull; WS 2019/2022</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 30c0-8.837 7.163-16 16-16s16 7.163 16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M2 34c0-4.418 4.03-8 9-8M46 34c0-4.418-4.03-8-9-8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="24" cy="34" r="4" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="11" cy="34" r="4" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="37" cy="34" r="4" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h3>Cloud Infrastructure</h3>
+                    <p>Provisioning, cost optimization, and operations management across AWS, Azure, and GCP environments.</p>
+                    <span class="service-tag">AWS &bull; Azure &bull; GCP</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="18" width="10" height="10" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                            <rect x="34" y="18" width="10" height="10" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                            <rect x="19" y="8" width="10" height="10" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                            <rect x="19" y="30" width="10" height="10" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M14 23h5M29 23h5M24 18v-4M24 30v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Network Administration</h3>
+                    <p>Design, implementation, and troubleshooting of routers, switches, firewalls, and VPN tunnels for secure connectivity.</p>
+                    <span class="service-tag">Cisco &bull; pfSense &bull; VPN</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 24l8-8 6 6 8-10 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="38" cy="38" r="6" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M36 38l1.5 1.5L40 36" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M6 40h24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>DevOps &amp; Automation</h3>
+                    <p>CI/CD pipeline design, infrastructure automation, and workflow optimization to ship faster with fewer errors.</p>
+                    <span class="service-tag">Ansible &bull; Terraform &bull; Docker</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="8" width="14" height="14" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                            <rect x="26" y="8" width="14" height="14" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                            <rect x="8" y="26" width="14" height="14" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                            <rect x="26" y="26" width="14" height="14" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M15 15v4M33 15v4M15 33v4M33 33v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Virtualization</h3>
+                    <p>Hypervisor deployment and management using VMware vSphere, Hyper-V, and Proxmox for consolidated, efficient workloads.</p>
+                    <span class="service-tag">VMware &bull; Hyper-V &bull; Proxmox</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section id="skills" class="section fade-in-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// skills</span>
+                <h2 class="section-title">Technologies &amp; Tools</h2>
+                <p class="section-subtitle">A curated stack built through two decades of hands-on production environments.</p>
+            </div>
+            <div class="skills-categories">
+
+                <div class="skill-category">
+                    <h3 class="category-label"><span class="accent">[</span>Linux<span class="accent">]</span></h3>
+                    <div class="skill-badges">
+                        <span class="badge">RHEL / CentOS</span>
+                        <span class="badge">Ubuntu / Debian</span>
+                        <span class="badge">Bash Scripting</span>
+                        <span class="badge">Systemd</span>
+                        <span class="badge">Kernel Tuning</span>
+                        <span class="badge">Package Management</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-label"><span class="accent">[</span>Automation<span class="accent">]</span></h3>
+                    <div class="skill-badges">
+                        <span class="badge">Ansible</span>
+                        <span class="badge">Bash</span>
+                        <span class="badge">PowerShell</span>
+                        <span class="badge">Cron / Scheduled Tasks</span>
+                        <span class="badge">Python Scripts</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-label"><span class="accent">[</span>IaC<span class="accent">]</span></h3>
+                    <div class="skill-badges">
+                        <span class="badge">Terraform</span>
+                        <span class="badge">cloud-init</span>
+                        <span class="badge">Packer</span>
+                        <span class="badge">Vagrant</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-label"><span class="accent">[</span>DevOps<span class="accent">]</span></h3>
+                    <div class="skill-badges">
+                        <span class="badge">Docker</span>
+                        <span class="badge">Git</span>
+                        <span class="badge">CI/CD Pipelines</span>
+                        <span class="badge">GitHub Actions</span>
+                        <span class="badge">Monitoring &amp; Alerting</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-label"><span class="accent">[</span>AI<span class="accent">]</span></h3>
+                    <div class="skill-badges">
+                        <span class="badge">AI-Assisted Ops</span>
+                        <span class="badge">LLM Tooling</span>
+                        <span class="badge">Prompt Engineering</span>
+                        <span class="badge">AI Workflow Integration</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section id="experience" class="section fade-in-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// experience</span>
+                <h2 class="section-title">20+ Years in the Field</h2>
+                <p class="section-subtitle">A career built on solving hard infrastructure problems at every scale.</p>
+            </div>
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2020 &mdash; Present</span>
+                        <h3>Senior System Administrator &amp; DevOps Consultant</h3>
+                        <p>Architecting and automating cloud-native and hybrid infrastructure. Leading DevOps transformations, implementing IaC pipelines with Terraform and Ansible, and integrating AI-assisted operational tooling into production workflows.</p>
+                        <div class="timeline-tags">
+                            <span class="badge sm">Cloud</span>
+                            <span class="badge sm">IaC</span>
+                            <span class="badge sm">DevOps</span>
+                            <span class="badge sm">AI Ops</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2014 &mdash; 2020</span>
+                        <h3>Infrastructure Engineer</h3>
+                        <p>Managed large-scale Linux and Windows Server environments across multiple data centers. Drove virtualization initiatives with VMware vSphere, reducing hardware costs by consolidating workloads. Built internal automation using Ansible and Bash.</p>
+                        <div class="timeline-tags">
+                            <span class="badge sm">Linux</span>
+                            <span class="badge sm">VMware</span>
+                            <span class="badge sm">Ansible</span>
+                            <span class="badge sm">Automation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2008 &mdash; 2014</span>
+                        <h3>Systems &amp; Network Administrator</h3>
+                        <p>Oversaw end-to-end network infrastructure including routers, switches, firewalls, and VPNs. Maintained Active Directory domains, implemented disaster recovery procedures, and managed a heterogeneous server estate.</p>
+                        <div class="timeline-tags">
+                            <span class="badge sm">Networking</span>
+                            <span class="badge sm">Windows Server</span>
+                            <span class="badge sm">AD</span>
+                            <span class="badge sm">Security</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2003 &mdash; 2008</span>
+                        <h3>IT Support &amp; Junior Systems Administrator</h3>
+                        <p>Started career in IT support, quickly advancing into server and infrastructure roles. Gained hands-on experience with early Linux deployments, Windows domain environments, and network hardware in SMB and enterprise settings.</p>
+                        <div class="timeline-tags">
+                            <span class="badge sm">Linux</span>
+                            <span class="badge sm">Windows</span>
+                            <span class="badge sm">Networking</span>
+                            <span class="badge sm">IT Support</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section id="projects" class="section fade-in-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// projects</span>
+                <h2 class="section-title">Selected Work</h2>
+                <p class="section-subtitle">A sample of real-world problems solved. Details updated as NDAs permit.</p>
+            </div>
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-index accent">01</span>
+                        <div class="project-links">
+                            <span class="project-status">Completed</span>
+                        </div>
+                    </div>
+                    <h3>Enterprise Network Overhaul</h3>
+                    <p>Redesigned the network architecture for a mid-size company, segmenting traffic with VLANs, replacing aging hardware, and implementing firewall policies that improved uptime and reduced latency across all sites.</p>
+                    <div class="project-tags">
+                        <span class="badge sm">Cisco</span>
+                        <span class="badge sm">pfSense</span>
+                        <span class="badge sm">VLANs</span>
+                        <span class="badge sm">VPN</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-index accent">02</span>
+                        <div class="project-links">
+                            <span class="project-status">Completed</span>
+                        </div>
+                    </div>
+                    <h3>Infrastructure Automation Pipeline</h3>
+                    <p>Implemented a full Ansible-based provisioning pipeline to automate server configuration from bare metal to production-ready. Reduced manual deployment time by 80% and eliminated configuration drift across the fleet.</p>
+                    <div class="project-tags">
+                        <span class="badge sm">Ansible</span>
+                        <span class="badge sm">Terraform</span>
+                        <span class="badge sm">Bash</span>
+                        <span class="badge sm">CI/CD</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-index accent">03</span>
+                        <div class="project-links">
+                            <span class="project-status">Completed</span>
+                        </div>
+                    </div>
+                    <h3>On-Premise to Cloud Migration</h3>
+                    <p>Led a zero-downtime migration of on-premise workloads to a hybrid cloud architecture. Designed the landing zone, set up VPN connectivity, and established monitoring and cost controls post-migration.</p>
+                    <div class="project-tags">
+                        <span class="badge sm">AWS</span>
+                        <span class="badge sm">Terraform</span>
+                        <span class="badge sm">Docker</span>
+                        <span class="badge sm">Monitoring</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="section fade-in-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// contact</span>
+                <h2 class="section-title">Let's Work Together</h2>
+                <p class="section-subtitle">Have a project or infrastructure challenge? Send a message and I'll get back to you within 24 hours.</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="contact-terminal">
+                        <div class="terminal-titlebar">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="terminal-title">contact.sh</span>
+                        </div>
+                        <div class="terminal-body">
+                            <p><span class="prompt-color">$</span> whoami</p>
+                            <p class="output">alejandro amador</p>
+                            <p><span class="prompt-color">$</span> cat services.txt</p>
+                            <p class="output">Linux &bull; Cloud &bull; DevOps &bull; IaC &bull; Automation &bull; AI</p>
+                            <p><span class="prompt-color">$</span> echo $AVAILABILITY</p>
+                            <p class="output accent">Open to new projects</p>
+                            <p><span class="prompt-color">$</span> <span class="blink">_</span></p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" autocomplete="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or infrastructure challenge..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-icon">&rarr;</span>
+                    </button>
+                    <p class="form-note">* This form is visual only. Backend integration coming soon.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <p class="footer-name">Alejandro Amador</p>
+                <p class="footer-copy">&copy; <span id="footerYear"></span> &mdash; System Administrator. All rights reserved.</p>
+                <p class="footer-credit">Built with <span class="accent">&lt;/&gt;</span> HTML, CSS &amp; JS</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
